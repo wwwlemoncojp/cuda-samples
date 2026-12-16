@@ -7,6 +7,8 @@ if(SAMPLE_SKIP_BUILD)
     return()
 endif()
 
+set(CMAKE_CUDA_ARCHITECTURES native CACHE STRING "" FORCE)
+
 project(smokeParticles LANGUAGES C CXX CUDA)
 
 include("${CMAKE_CURRENT_SOURCE_DIR}/../../../cmake/CudaSampleCommon.cmake")
